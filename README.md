@@ -48,23 +48,6 @@ I'm an **AI/ML Engineer** passionate about building intelligent, data-driven sol
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=KhajavaliKadapa&show_icons=true&theme=dark&include_all_commits=true&count_private=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhajavaliKadapa&layout=compact&langs_count=8&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9"/>
-
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=KhajavaliKadapa&theme=dark&background=0d1117&border=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff)
-
-</div>
-
----
-
 ### 🚀 Featured Projects
 
 | Project | Description | Tech |
@@ -90,7 +73,7 @@ I'm an **AI/ML Engineer** passionate about building intelligent, data-driven sol
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khajavali-kadapa)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://KhajavaliKadapa.github.io)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khajavali9509@gmail.com)
+[![Email](https://img.shields.io/badge/khajavali9509%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khajavali9509@gmail.com)
 
 </div>
 
